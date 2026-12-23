@@ -105,7 +105,9 @@ export function buildEditSetupFileCard(setupFileId: string): GoogleAppsScript.Ca
 
     const calendarAction = CardService.newAction().setFunctionName(onGenerateCalendar.name).setParameters(GenerateCalendarParams.build({ setupFileId }));
     calendarSection.addWidget(
-        CardService.newTextButton().setText("Regenerar Calendario").setTextButtonStyle(CardService.TextButtonStyle.OUTLINED).setOnClickAction(calendarAction),
+        CardService.newButtonSet().addButton(
+            CardService.newTextButton().setText("Regenerar Calendario").setTextButtonStyle(CardService.TextButtonStyle.OUTLINED).setOnClickAction(calendarAction),
+        ),
     );
 
     // --- Step 2: Re-use / Copy ---
@@ -165,7 +167,9 @@ export function buildEditSetupFileCard(setupFileId: string): GoogleAppsScript.Ca
         .addRequiredWidget(CopySetupFileInputs.fieldName("folderId"));
 
     copySection.addWidget(
-        CardService.newTextButton().setText("Copiar Registro Inicial").setTextButtonStyle(CardService.TextButtonStyle.OUTLINED).setOnClickAction(copyAction),
+        CardService.newButtonSet().addButton(
+            CardService.newTextButton().setText("Copiar Registro Inicial").setTextButtonStyle(CardService.TextButtonStyle.OUTLINED).setOnClickAction(copyAction),
+        ),
     );
 
     // --- Step 3: Finalize (Context Only) ---
