@@ -140,7 +140,7 @@ export function buildReportCreateReportsCard(persistentData: ReportPersistentDat
     const generateIndividualButton = CardService.newTextButton().setText("🎓 - Generar reporte").setOnClickAction(generateIndividualAction);
 
     // Agregar los widgets a la sección individual
-    individualReportSection.addWidget(studentDropdown).addWidget(fileNameInput).addWidget(generateIndividualButton);
+    individualReportSection.addWidget(studentDropdown).addWidget(fileNameInput).addWidget(CardService.newButtonSet().addButton(generateIndividualButton));
 
     return card.addSection(allReportsSection).addSection(individualReportSection).build();
 }
