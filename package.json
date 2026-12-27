@@ -9,7 +9,7 @@
     "@biomejs/biome": "^2.6.10",
     "@gas-plugin/unplugin": "^0.3.0",
     "@google/clasp": "^3.4.1",
-    "@kitajs/html": "^4.2.13",
+    "@kitajs/html": "^5.0.3",
     "@swc/core": "^1.16.31",
     "@swc/jest": "^0.2.39",
     "@types/google-apps-script": "^2.0.19",
